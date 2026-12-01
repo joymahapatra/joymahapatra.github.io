@@ -97,7 +97,7 @@ section:last-child { border-bottom:0; }
 
 /* Footer */
 footer {
-  position:fixed; bottom:0; left:0; z-index:100; width:100%; padding:.5rem 1rem;
+  position:relative; width:100%; padding:.5rem 1rem;
   border-top:1px solid var(--border); background:var(--surface); color:var(--subtle);
   text-align:center; font-size:.8rem;
 }
